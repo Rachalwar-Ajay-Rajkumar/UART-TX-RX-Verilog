@@ -1,36 +1,64 @@
-UART Transmitter and Receiver using Verilog
+UART Transmitter and Receiver using Verilog HDL
 
-Project Overview
+📌 Project Overview
 
-This project implements a UART (Universal Asynchronous Receiver/Transmitter) using Verilog HDL.
+This project implements a UART (Universal Asynchronous Receiver/Transmitter) communication system using Verilog Hardware Description Language (HDL).
 
-Modules
+UART is a serial communication protocol used to transfer data between digital devices. This project includes both transmitter and receiver modules.
 
-- "Transmitter.v" – UART transmitter module
-- "Receiver.v" – UART receiver module
-- "UART.v" – Top-level UART module
-- "UART_TB.v" – Testbench for simulation
+🎯 Objectives
 
-Simulation Tool
+- To design a UART transmitter using Verilog HDL.
+- To design a UART receiver using Verilog HDL.
+- To understand serial data transmission and reception.
+- To simulate and verify UART communication using a testbench.
 
-QuestaSim
+🛠️ Technologies Used
 
-Test Results
+- Hardware Description Language: Verilog HDL
+- Design: UART Transmitter and Receiver
+- Simulation: Add the simulator you used (Vivado / ModelSim / QuestaSim).
 
-The UART loopback simulation was successfully tested with two data values:
+📂 Project Files
 
-Input Data| Received Data| Error
-A5| A5| 0
-3C| 3C| 0
+File Name| Description
+"Transmitter.v"| UART transmitter module
+"Receiver.v"| UART receiver module
+"UART.v"| Top-level UART module
+"UART_TB.v"| Testbench for simulation
+"README.md"| Project documentation
 
-Both test cases completed successfully.
+⚙️ Working Principle
 
-How to Run
+1. UART Transmitter
 
-1. Compile all Verilog files in QuestaSim.
-2. Simulate the "uart_tb" module.
-3. Observe the output and waveform.
+The transmitter converts parallel data into serial data and sends it through the transmission line.
 
-Author
+2. UART Receiver
+
+The receiver accepts serial data and converts it back into parallel data.
+
+3. UART Communication
+
+The transmitter and receiver work together to perform serial data communication.
+
+🧪 Simulation and Verification
+
+The UART design can be tested using the Verilog testbench ("UART_TB.v").
+
+Simulation helps verify the transmitter and receiver functionality.
+
+📚 Applications
+
+- Serial communication systems
+- Embedded systems
+- Microcontroller communication
+- Digital electronics projects
+
+👩‍💻 Author
 
 Ajay Rajkumar Rachalwar
+
+⭐ Conclusion
+
+This project demonstrates the design and implementation of UART transmitter and receiver modules using Verilog HDL. It helps understand serial communication and digital system design.
