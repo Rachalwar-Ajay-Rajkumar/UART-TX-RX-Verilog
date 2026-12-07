@@ -15,9 +15,10 @@ UART is a serial communication protocol used to transfer data between digital de
 
 🛠️ Technologies Used
 
-- Hardware Description Language: Verilog HDL
+- HDL: Verilog
+- Simulation Tool:Questasim
 - Design: UART Transmitter and Receiver
-- Simulation: Add the simulator you used (Vivado / ModelSim / QuestaSim).
+- Verification: Verilog Testbench
 
 📂 Project Files
 
@@ -40,13 +41,15 @@ The receiver accepts serial data and converts it back into parallel data.
 
 3. UART Communication
 
-The transmitter and receiver work together to perform serial data communication.
+The transmitter and receiver work together to perform serial data conmmunication
 
-🧪 Simulation and Verification
+Simulation and Verification
+The UART Transmitter and Receiver modules were simulated using Questasim.
 
-The UART design can be tested using the Verilog testbench ("UART_TB.v").
+The Verilog testbench ("UART_TB.v") is used to verify UART communication functionality.
 
-Simulation helps verify the transmitter and receiver functionality.
+Simulation waveforms can be included to demonstrate the transmitter and receiver operation.
+
 
 📚 Applications
 
